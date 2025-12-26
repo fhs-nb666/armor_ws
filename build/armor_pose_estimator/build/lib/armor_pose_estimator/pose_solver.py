@@ -27,7 +27,9 @@ class PoseSoler(Node):
             10
         )
         from geometry_msgs.msg import Pose
+        from std_msgs.msg import Float32MultiArray
         self.pose_pub = self.create_publisher(Pose, 'armor_pose_pnp', 10)
+        self.pose_true_pub = self.create_publisher(Float32MultiArray, 'armor_pose_true', 10)
         self.camera_matrix = np.array([
             [1286.307063384126, 0, 645.34450819155256],
             [0, 1288.1400736562441, 483.6163720308021],
@@ -45,6 +47,7 @@ class PoseSoler(Node):
         if success:
             self.get_logger().info(f'PnP解算成功: tvec={tvec.ravel()}, rvec={rvec.ravel()}')
             from geometry_msgs.msg import Pose
+            from std_msgs.msg import Float32MultiArray
             pose_msg = Pose()
             pose_msg.position.x = float(tvec[0])
             pose_msg.position.y = float(tvec[1])
@@ -58,6 +61,11 @@ class PoseSoler(Node):
             pose_msg.orientation.z = float(quat[2])
             pose_msg.orientation.w = float(quat[3])
             self.pose_pub.publish(pose_msg)
+            # 计算yaw
+            yaw = np.arctan2(2.0*(quat[3]*quat[2] + quat[0]*quat[1]), 1.0-2.0*(quat[1]**2 + quat[2]**2))
+            pose_true = Float32MultiArray()
+            pose_true.data = [float(tvec[0]), float(tvec[1]), float(tvec[2]), float(yaw)]
+            self.pose_true_pub.publish(pose_true)
         else:
             self.get_logger().warn('PnP解算失败')
 
