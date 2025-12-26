@@ -1,0 +1,26 @@
+image_width: 1280
+image_height: 1024
+camera_name: mv_camera
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1497.54809,    0.     ,  603.10115,
+            0.     , 1500.23405,  527.84364,
+            0.     ,    0.     ,    1.     ]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.082861, 0.208357, 0.003498, -0.006839, 0.000000]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1., 0., 0.,
+         0., 1., 0.,
+         0., 0., 1.]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1490.03857,    0.     ,  597.00343,    0.     ,
+            0.     , 1497.70664,  530.36195,    0.     ,
+            0.     ,    0.     ,    1.     ,    0.     ]

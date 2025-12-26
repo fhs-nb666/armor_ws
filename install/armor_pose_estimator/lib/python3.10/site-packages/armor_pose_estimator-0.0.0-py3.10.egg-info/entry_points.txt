@@ -1,0 +1,6 @@
+[console_scripts]
+filter = armor_pose_estimator.filter:main
+pose_solver = armor_pose_estimator.pose_solver:main
+publisher = armor_pose_estimator.publisher:main
+subscriber = armor_pose_estimator.subscriber:main
+

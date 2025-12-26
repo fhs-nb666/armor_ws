@@ -1,0 +1,48 @@
+running egg_info
+creating ../../build/armor_pose_estimator/armor_pose_estimator.egg-info
+writing ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/PKG-INFO
+writing dependency_links to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/dependency_links.txt
+writing entry points to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/entry_points.txt
+writing requirements to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/requires.txt
+writing top-level names to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/top_level.txt
+writing manifest file '../../build/armor_pose_estimator/armor_pose_estimator.egg-info/SOURCES.txt'
+reading manifest file '../../build/armor_pose_estimator/armor_pose_estimator.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/armor_pose_estimator/armor_pose_estimator.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/fhs/armor_ws/build/armor_pose_estimator/build
+creating /home/fhs/armor_ws/build/armor_pose_estimator/build/lib
+creating /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+copying armor_pose_estimator/pose_solver.py -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+copying armor_pose_estimator/publisher.py -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+copying armor_pose_estimator/subscriber.py -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+copying armor_pose_estimator/__init__.py -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+creating /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/data
+copying armor_pose_estimator/data/data.csv -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/data
+running install
+running install_lib
+creating /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+creating /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/data
+copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/data/data.csv -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/data
+copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/pose_solver.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/publisher.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/subscriber.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/__init__.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/pose_solver.py to pose_solver.cpython-310.pyc
+byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/publisher.py to publisher.cpython-310.pyc
+byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/subscriber.py to subscriber.cpython-310.pyc
+byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/fhs/armor_ws/install/armor_pose_estimator/share/ament_index
+creating /home/fhs/armor_ws/install/armor_pose_estimator/share/ament_index/resource_index
+creating /home/fhs/armor_ws/install/armor_pose_estimator/share/ament_index/resource_index/packages
+copying resource/armor_pose_estimator -> /home/fhs/armor_ws/install/armor_pose_estimator/share/ament_index/resource_index/packages
+copying package.xml -> /home/fhs/armor_ws/install/armor_pose_estimator/share/armor_pose_estimator
+running install_egg_info
+Copying ../../build/armor_pose_estimator/armor_pose_estimator.egg-info to /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator-0.0.0-py3.10.egg-info
+running install_scripts
+Installing pose_solver script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+Installing publisher script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+Installing subscriber script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+writing list of installed files to '/home/fhs/armor_ws/build/armor_pose_estimator/install.log'

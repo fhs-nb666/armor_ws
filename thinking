@@ -1,0 +1,30 @@
+一个数据发布节点，从data.csv读取数据，并通过topic发布。
+
+一个姿态解算节点，订阅数据发布节点的话题，进行PnP解算，并发布解算后的位姿。
+
+一个滤波节点，订阅解算后的位姿，进行卡尔曼滤波，并发布滤波后的位姿。
+
+一个可视化节点（可以用非ROS的Python脚本，或者ROS节点配合rviz，但任务要求绘制曲线，我们可以先用matplotlib绘制，然后保存图像）。
+
+
+armor_ws/
+├── src/
+│   ├── armor_pose_estimator/         # ROS2包，姿态解算与发布
+│   │   ├── armor_pose_estimator/     # Python包
+│   │   │   ├── __init__.py
+│   │   │   ├── publisher.py          # 读取csv并发布topic ok
+│   │   │   ├── pose_solver.py        # 解算姿态
+│   │   │   ├── filter.py             # KF/EKF/UKF滤波
+│   │   │   └── subscriber.py         # 订阅topic并处理 ok
+│   │   ├── launch/
+│   │   │   └── armor.launch.py
+│   │   ├── data/
+│   │   │   ├── data.csv
+│   │   │   └── correct_camera_info.yaml
+│   │   ├── resource/
+│   │   ├── package.xml
+│   │   └── setup.py
+│   └── armor_plot/                   # 绘图脚本（可不在ROS2包内）
+│       ├── plot.py
+│       └── requirements.txt
+└── README.md

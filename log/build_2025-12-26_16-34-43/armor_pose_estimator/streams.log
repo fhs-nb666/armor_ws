@@ -1,0 +1,47 @@
+[0.510s] Invoking command in '/home/fhs/armor_ws/build/armor_pose_estimator': PYTHONPATH=/home/fhs/armor_ws/build/armor_pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/fhs/armor_ws/build/armor_pose_estimator/build
+[0.732s] running develop
+[0.852s] Removing /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor-pose-estimator.egg-link (link to .)
+[0.876s] Invoked command in '/home/fhs/armor_ws/build/armor_pose_estimator' returned '0': PYTHONPATH=/home/fhs/armor_ws/build/armor_pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/fhs/armor_ws/build/armor_pose_estimator/build
+[0.878s] Invoking command in '/home/fhs/armor_ws/src/armor_pose_estimator': PYTHONPATH=/home/fhs/armor_ws/build/armor_pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/armor_pose_estimator build --build-base /home/fhs/armor_ws/build/armor_pose_estimator/build install --record /home/fhs/armor_ws/build/armor_pose_estimator/install.log --single-version-externally-managed install_data --force
+[1.084s] running egg_info
+[1.085s] writing ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/PKG-INFO
+[1.085s] writing dependency_links to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/dependency_links.txt
+[1.085s] writing entry points to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/entry_points.txt
+[1.085s] writing requirements to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/requires.txt
+[1.085s] writing top-level names to ../../build/armor_pose_estimator/armor_pose_estimator.egg-info/top_level.txt
+[1.086s] reading manifest file '../../build/armor_pose_estimator/armor_pose_estimator.egg-info/SOURCES.txt'
+[1.086s] adding license file 'LICENSE'
+[1.087s] writing manifest file '../../build/armor_pose_estimator/armor_pose_estimator.egg-info/SOURCES.txt'
+[1.087s] running build
+[1.087s] running build_py
+[1.087s] copying armor_pose_estimator/pose_solver.py -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+[1.087s] copying armor_pose_estimator/filter.py -> /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator
+[1.088s] running install
+[1.088s] running install_lib
+[1.089s] creating /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+[1.089s] creating /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/data
+[1.089s] copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/data/data.csv -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/data
+[1.089s] copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/pose_solver.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+[1.089s] copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/publisher.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+[1.089s] copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/filter.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+[1.089s] copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/subscriber.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+[1.089s] copying /home/fhs/armor_ws/build/armor_pose_estimator/build/lib/armor_pose_estimator/__init__.py -> /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator
+[1.089s] byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/pose_solver.py to pose_solver.cpython-310.pyc
+[1.090s] byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/publisher.py to publisher.cpython-310.pyc
+[1.091s] byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/filter.py to filter.cpython-310.pyc
+[1.091s] byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/subscriber.py to subscriber.cpython-310.pyc
+[1.092s] byte-compiling /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator/__init__.py to __init__.cpython-310.pyc
+[1.092s] running install_data
+[1.092s] copying resource/armor_pose_estimator -> /home/fhs/armor_ws/install/armor_pose_estimator/share/ament_index/resource_index/packages
+[1.092s] copying package.xml -> /home/fhs/armor_ws/install/armor_pose_estimator/share/armor_pose_estimator
+[1.092s] creating /home/fhs/armor_ws/install/armor_pose_estimator/share/armor_pose_estimator/launch
+[1.092s] copying launch/armor.launch.py -> /home/fhs/armor_ws/install/armor_pose_estimator/share/armor_pose_estimator/launch
+[1.092s] running install_egg_info
+[1.094s] Copying ../../build/armor_pose_estimator/armor_pose_estimator.egg-info to /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor_pose_estimator-0.0.0-py3.10.egg-info
+[1.095s] running install_scripts
+[1.114s] Installing filter script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+[1.114s] Installing pose_solver script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+[1.114s] Installing publisher script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+[1.114s] Installing subscriber script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+[1.114s] writing list of installed files to '/home/fhs/armor_ws/build/armor_pose_estimator/install.log'
+[1.135s] Invoked command in '/home/fhs/armor_ws/src/armor_pose_estimator' returned '0': PYTHONPATH=/home/fhs/armor_ws/build/armor_pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/armor_pose_estimator build --build-base /home/fhs/armor_ws/build/armor_pose_estimator/build install --record /home/fhs/armor_ws/build/armor_pose_estimator/install.log --single-version-externally-managed install_data --force

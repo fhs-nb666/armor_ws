@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing armor_pose_estimator.egg-info/PKG-INFO
+writing dependency_links to armor_pose_estimator.egg-info/dependency_links.txt
+writing entry points to armor_pose_estimator.egg-info/entry_points.txt
+writing requirements to armor_pose_estimator.egg-info/requires.txt
+writing top-level names to armor_pose_estimator.egg-info/top_level.txt
+reading manifest file 'armor_pose_estimator.egg-info/SOURCES.txt'
+writing manifest file 'armor_pose_estimator.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/fhs/armor_ws/install/armor_pose_estimator/lib/python3.10/site-packages/armor-pose-estimator.egg-link (link to .)
+Installing pose_solver script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+Installing publisher script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+Installing subscriber script to /home/fhs/armor_ws/install/armor_pose_estimator/lib/armor_pose_estimator
+
+Installed /home/fhs/armor_ws/build/armor_pose_estimator
+running symlink_data
+symbolically linking /home/fhs/armor_ws/build/armor_pose_estimator/resource/armor_pose_estimator -> /home/fhs/armor_ws/install/armor_pose_estimator/share/ament_index/resource_index/packages
+symbolically linking /home/fhs/armor_ws/build/armor_pose_estimator/package.xml -> /home/fhs/armor_ws/install/armor_pose_estimator/share/armor_pose_estimator
